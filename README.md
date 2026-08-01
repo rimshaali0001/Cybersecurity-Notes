@@ -1,2 +1,2 @@
-# Cybersecurity-Notes
-Notes from cybersecurity courses I'm taking on Coursera - Google Cybersecurity Certificate + others
+learning-notes
+Notes from courses I'm taking on Coursera - cybersecurity, AI, and other tech skills
