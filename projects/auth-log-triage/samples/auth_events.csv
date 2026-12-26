@@ -1,0 +1,9 @@
+timestamp,user,source_ip,outcome
+2027-01-01T09:00:00Z,demo_alex,192.0.2.10,failure
+2027-01-01T09:01:00Z,demo_alex,192.0.2.10,failure
+2027-01-01T09:02:00Z,demo_casey,198.51.100.8,success
+2027-01-01T09:03:00Z,demo_alex,192.0.2.10,failure
+2027-01-01T09:04:00Z,demo_alex,192.0.2.10,success
+2027-01-01T09:10:00Z,demo_morgan,203.0.113.22,failure
+2027-01-01T09:16:00Z,demo_morgan,203.0.113.22,failure
+2027-01-01T09:22:00Z,demo_morgan,203.0.113.22,failure
