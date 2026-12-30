@@ -1,0 +1,16 @@
+{
+  "rows": 4000,
+  "normal": 3660,
+  "threat": 340,
+  "missing": 0,
+  "duplicates": 25,
+  "train_size": 3200,
+  "test_size": 800,
+  "train_positive": 272,
+  "test_positive": 68,
+  "selected": "Tuned Random Forest",
+  "best_params": {
+    "max_depth": null,
+    "min_samples_leaf": 3
+  }
+}
